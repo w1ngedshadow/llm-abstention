@@ -1,0 +1,10 @@
+{
+  "selection_sha256": "1074308d4813b06f82fe98b2e25ca5af10b1e011e807740b12c3918ddab065b5",
+  "input_sha256": {
+    "scores": "8b9ae720b8c5f03ddf3247210a6d88545831e1de58ee927d00fc3a0058fdef4a",
+    "splits": "366893a1d33a373be75cafa9d6c3d2a623775c0e2a504f33b2082995bc41befc",
+    "predictions": "b170951fdb7eb35bd77ff28d7ca71e4a96b7c25422d35ff6af165645806a9408"
+  },
+  "thresholds_reselected": false,
+  "test_evaluated": true
+}
