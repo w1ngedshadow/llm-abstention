@@ -74,7 +74,12 @@
 - [`results/baseline_vitaminc.ipynb`](results/baseline_vitaminc.ipynb) — ноутбук baseline.
 - [`requirements.txt`](requirements.txt) — зависимости.
 
-Текущий прогресс, настройки запусков и результаты отдельных экспериментов описываются в соответствующих материалах, а итоговое сравнение методов — в научном отчёте.
+### Второй этап
+
+- [Предложенный метод и результаты по классам](report/stage2_method.md).
+- [Проверка порогов Learn then Test и порядок запуска](report/stage2_ltt.md).
+- [Итоговая таблица риска и охвата на тестовой выборке](results/ltt_test/test_summary.csv).
+
 
 ## Воспроизведение
 
