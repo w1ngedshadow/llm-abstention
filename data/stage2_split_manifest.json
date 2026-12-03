@@ -1,0 +1,79 @@
+{
+  "dataset": "tals/vitaminc",
+  "revision": "be6febb761b0b2807687e61e0b5282e459df2fa0",
+  "seed": 42,
+  "selection": "SHA256(seed:source:case_id); complete groups; no label stratification",
+  "sources": {
+    "dev": {
+      "url": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/dev.jsonl",
+      "sha256": "544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5"
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/test.jsonl",
+      "sha256": "7ad1808dbc30c62e0a1427a53022d0dfaff668a1fde3c4b612a2d266edd753ad"
+    }
+  },
+  "baseline_sha256": {
+    "baseline_dev.jsonl": "673375ba0faf2402d127b6f55e16979fecb4250cdfc018278fe96766193cf5aa",
+    "baseline_test.jsonl": "641d61119a1f617f9770b4bb154439eea9bbf0c45efc66eb9ec2295b97d76c1f"
+  },
+  "excluded_baseline_groups": 400,
+  "eligible_groups": {
+    "dev": 18636,
+    "test": 16287
+  },
+  "counts": {
+    "fit": {
+      "groups": 200,
+      "examples": 681,
+      "examples_per_label": {
+        "SUPPORTS": 341,
+        "REFUTES": 246,
+        "NOT ENOUGH INFO": 94
+      },
+      "groups_per_label": {
+        "SUPPORTS": 200,
+        "REFUTES": 123,
+        "NOT ENOUGH INFO": 76
+      }
+    },
+    "calibration": {
+      "groups": 500,
+      "examples": 1693,
+      "examples_per_label": {
+        "SUPPORTS": 846,
+        "REFUTES": 612,
+        "NOT ENOUGH INFO": 235
+      },
+      "groups_per_label": {
+        "SUPPORTS": 499,
+        "REFUTES": 308,
+        "NOT ENOUGH INFO": 190
+      }
+    },
+    "test": {
+      "groups": 200,
+      "examples": 676,
+      "examples_per_label": {
+        "SUPPORTS": 338,
+        "REFUTES": 244,
+        "NOT ENOUGH INFO": 94
+      },
+      "groups_per_label": {
+        "SUPPORTS": 199,
+        "REFUTES": 122,
+        "NOT ENOUGH INFO": 77
+      }
+    }
+  },
+  "case_id_overlaps": 0,
+  "baseline_case_id_overlaps": 0,
+  "duplicate_unique_ids": 0,
+  "page_overlaps": {
+    "fit/calibration": 35,
+    "fit/test": 0,
+    "calibration/test": 0,
+    "test/baseline": 21
+  },
+  "output_sha256": "366893a1d33a373be75cafa9d6c3d2a623775c0e2a504f33b2082995bc41befc"
+}
