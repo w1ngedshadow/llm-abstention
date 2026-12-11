@@ -1,0 +1,12 @@
+{
+  "selection_sha256": "97a682795656daca1155961dfd5dde491c88d6ef9e83d95f8177fb530fa8f940",
+  "input_sha256": {
+    "scores": "8b9ae720b8c5f03ddf3247210a6d88545831e1de58ee927d00fc3a0058fdef4a",
+    "splits": "366893a1d33a373be75cafa9d6c3d2a623775c0e2a504f33b2082995bc41befc",
+    "predictions": "b170951fdb7eb35bd77ff28d7ca71e4a96b7c25422d35ff6af165645806a9408",
+    "old_plan": "a77748bdb4e84a011916a66d44e01d02eec3bb72953d762bfd8f47f6792ff28a",
+    "pages": "b393f8783b5283d55dd8d086180ca70d600ffeaf2664fb4a159e8e323866b46e"
+  },
+  "evaluation": "Exploratory: stage2 test already inspected",
+  "new_final_test_read": false
+}

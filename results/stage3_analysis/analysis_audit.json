@@ -1,0 +1,8 @@
+{
+  "selection_sha256": "97a682795656daca1155961dfd5dde491c88d6ef9e83d95f8177fb530fa8f940",
+  "bootstrap": "2000 whole-page draws, seed 43, percentile 95%; descriptive, not risk certificates",
+  "curves": "All tied scores accepted together; test curves are exploratory, not threshold tuning",
+  "labels": "True class; coverage denominator is all examples of that class",
+  "table": "Same acceptance mask from text-derived scores; table risk is descriptive only",
+  "new_final_test_read": false
+}

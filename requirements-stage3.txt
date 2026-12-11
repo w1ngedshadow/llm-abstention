@@ -1,0 +1,5 @@
+# Только анализ сохранённых данных, без Qwen/PyTorch. Проверено на Python 3.12.
+numpy==2.5.1
+pandas==3.0.6
+scipy==1.18.0
+matplotlib==3.11.1
