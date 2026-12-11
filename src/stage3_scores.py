@@ -80,7 +80,7 @@ def fit_temperatures(source, target, correct, label_index):
                                    method="bounded").x) for w in (0, 1)]
 
 
-def score(data):
+def score_with_models(data):
     views = paired_views(data)
     text, table = views["text"], views["table"]
     fit = text.split.eq("fit").to_numpy()
@@ -119,7 +119,12 @@ def score(data):
         rows["seconds_first"] = primary.seconds_per_example
         rows["seconds_second"] = other.seconds_per_example
         frames.append(rows.reset_index())
-    return pd.concat(frames, ignore_index=True), (temperature, ecl, gate)
+    return pd.concat(frames, ignore_index=True), (temperature, ecl, gate), models
+
+
+def score(data):
+    rows, params, _ = score_with_models(data)
+    return rows, params
 
 
 def summarize(scores, output):
