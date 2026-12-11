@@ -1,8 +1,10 @@
 """Общий порог должен пройти обе проверки; новый test не участвует."""
 import copy
+import hashlib
 import json
 from pathlib import Path
 import sys
+import tempfile
 import unittest
 
 import numpy as np
@@ -15,6 +17,43 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 from calibrate_stage3 import (METHODS, INPUTS, ROOT, check_thresholds, choose_thresholds,
                               load_plan, validate_rows)
 from ltt_thresholds import file_sha256
+
+
+def source_sha256_variants(path):
+    """Совместимость старых хешей кода: допускаем только замену LF/CRLF."""
+    raw = Path(path).read_bytes()
+    lf = raw.replace(b"\r\n", b"\n")
+    crlf = lf.replace(b"\n", b"\r\n")
+    return {hashlib.sha256(content).hexdigest() for content in [raw, lf, crlf]}
+
+
+class TestSourceHashes(unittest.TestCase):
+    def test_lf_and_crlf_match_both_recorded_formats(self):
+        lf = "message = 'Привет'\nprint(message)\n".encode("utf-8")
+        crlf = lf.replace(b"\n", b"\r\n")
+        expected = {hashlib.sha256(content).hexdigest() for content in [lf, crlf]}
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "example.py"
+            for content in [lf, crlf]:
+                path.write_bytes(content)
+                self.assertEqual(source_sha256_variants(path), expected)
+
+    def test_code_change_is_rejected(self):
+        original = b"bound = 4\r\n"
+        expected = hashlib.sha256(original).hexdigest()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "example.py"
+            for changed in [b"bound = 5\n", b"bound = 5\r\n"]:
+                path.write_bytes(changed)
+                self.assertNotIn(expected, source_sha256_variants(path))
+
+    def test_spaces_and_final_newline_are_not_ignored(self):
+        expected = hashlib.sha256(b"bound = 4\n").hexdigest()
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "example.py"
+            for changed in [b"bound = 4 \n", b"bound = 4", b" bound = 4\n"]:
+                path.write_bytes(changed)
+                self.assertNotIn(expected, source_sha256_variants(path))
 
 
 def small_plan():
@@ -200,7 +239,9 @@ class TestFrozenCalibration(unittest.TestCase):
         for name, digest in frozen["plan"]["input_sha256"].items():
             self.assertEqual(file_sha256(ROOT / INPUTS[name]), digest)
         for name, digest in frozen["audit"]["code_sha256"].items():
-            self.assertEqual(file_sha256(ROOT / name), digest)
+            # Хеши старого запуска могли быть записаны до преобразования CRLF в LF при git add.
+            # Для данных и selection.json выше остаётся строгое побайтовое сравнение.
+            self.assertIn(digest, source_sha256_variants(ROOT / name), f"Source content changed: {name}")
         self.assertEqual(len(frozen["selected"]), 78)
         checks = pd.read_csv(directory / "threshold_checks.csv", float_precision="round_trip")
         for choice in frozen["selected"]:
