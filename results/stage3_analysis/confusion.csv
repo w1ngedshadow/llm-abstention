@@ -1,0 +1,143 @@
+scenario,checker,method,target,threshold,correction,split,layout,label,prediction,count,family_size,cutoff,status,calibration_answered,calibration_coverage,calibration_risk,p_value
+reference,none,answer_all,,,none,calibration,text,NOT ENOUGH INFO,NOT ENOUGH INFO,19,,,,,,,
+reference,none,answer_all,,,none,calibration,text,NOT ENOUGH INFO,REFUTES,106,,,,,,,
+reference,none,answer_all,,,none,calibration,text,NOT ENOUGH INFO,SUPPORTS,110,,,,,,,
+reference,none,answer_all,,,none,calibration,text,REFUTES,NOT ENOUGH INFO,10,,,,,,,
+reference,none,answer_all,,,none,calibration,text,REFUTES,REFUTES,400,,,,,,,
+reference,none,answer_all,,,none,calibration,text,REFUTES,SUPPORTS,202,,,,,,,
+reference,none,answer_all,,,none,calibration,text,SUPPORTS,NOT ENOUGH INFO,8,,,,,,,
+reference,none,answer_all,,,none,calibration,text,SUPPORTS,REFUTES,185,,,,,,,
+reference,none,answer_all,,,none,calibration,text,SUPPORTS,SUPPORTS,653,,,,,,,
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,text,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,text,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,text,REFUTES,SUPPORTS,34,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,text,SUPPORTS,SUPPORTS,300,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,text,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,text,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,text,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,text,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,text,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,text,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,NOT ENOUGH INFO,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,NOT ENOUGH INFO,SUPPORTS,29,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,text,SUPPORTS,SUPPORTS,304,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+reference,none,answer_all,,,none,calibration,table,NOT ENOUGH INFO,NOT ENOUGH INFO,32,,,,,,,
+reference,none,answer_all,,,none,calibration,table,NOT ENOUGH INFO,REFUTES,102,,,,,,,
+reference,none,answer_all,,,none,calibration,table,NOT ENOUGH INFO,SUPPORTS,101,,,,,,,
+reference,none,answer_all,,,none,calibration,table,REFUTES,NOT ENOUGH INFO,21,,,,,,,
+reference,none,answer_all,,,none,calibration,table,REFUTES,REFUTES,386,,,,,,,
+reference,none,answer_all,,,none,calibration,table,REFUTES,SUPPORTS,205,,,,,,,
+reference,none,answer_all,,,none,calibration,table,SUPPORTS,NOT ENOUGH INFO,13,,,,,,,
+reference,none,answer_all,,,none,calibration,table,SUPPORTS,REFUTES,184,,,,,,,
+reference,none,answer_all,,,none,calibration,table,SUPPORTS,SUPPORTS,649,,,,,,,
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,table,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,calibration,table,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,calibration,table,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,table,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,calibration,table,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,table,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,calibration,table,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,31,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,table,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,calibration,table,SUPPORTS,SUPPORTS,299,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,NOT ENOUGH INFO,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,NOT ENOUGH INFO,SUPPORTS,29,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,REFUTES,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,REFUTES,SUPPORTS,33,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,calibration,table,SUPPORTS,SUPPORTS,304,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+reference,none,answer_all,,,none,test,text,NOT ENOUGH INFO,NOT ENOUGH INFO,11,,,,,,,
+reference,none,answer_all,,,none,test,text,NOT ENOUGH INFO,REFUTES,51,,,,,,,
+reference,none,answer_all,,,none,test,text,NOT ENOUGH INFO,SUPPORTS,32,,,,,,,
+reference,none,answer_all,,,none,test,text,REFUTES,NOT ENOUGH INFO,2,,,,,,,
+reference,none,answer_all,,,none,test,text,REFUTES,REFUTES,178,,,,,,,
+reference,none,answer_all,,,none,test,text,REFUTES,SUPPORTS,64,,,,,,,
+reference,none,answer_all,,,none,test,text,SUPPORTS,NOT ENOUGH INFO,4,,,,,,,
+reference,none,answer_all,,,none,test,text,SUPPORTS,REFUTES,73,,,,,,,
+reference,none,answer_all,,,none,test,text,SUPPORTS,SUPPORTS,261,,,,,,,
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,text,SUPPORTS,SUPPORTS,118,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,text,SUPPORTS,SUPPORTS,119,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,text,SUPPORTS,SUPPORTS,118,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,text,SUPPORTS,SUPPORTS,119,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,text,SUPPORTS,SUPPORTS,118,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,text,NOT ENOUGH INFO,SUPPORTS,13,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,text,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,text,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,text,SUPPORTS,SUPPORTS,119,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+reference,none,answer_all,,,none,test,table,NOT ENOUGH INFO,NOT ENOUGH INFO,13,,,,,,,
+reference,none,answer_all,,,none,test,table,NOT ENOUGH INFO,REFUTES,51,,,,,,,
+reference,none,answer_all,,,none,test,table,NOT ENOUGH INFO,SUPPORTS,30,,,,,,,
+reference,none,answer_all,,,none,test,table,REFUTES,NOT ENOUGH INFO,6,,,,,,,
+reference,none,answer_all,,,none,test,table,REFUTES,REFUTES,167,,,,,,,
+reference,none,answer_all,,,none,test,table,REFUTES,SUPPORTS,71,,,,,,,
+reference,none,answer_all,,,none,test,table,SUPPORTS,NOT ENOUGH INFO,8,,,,,,,
+reference,none,answer_all,,,none,test,table,SUPPORTS,REFUTES,84,,,,,,,
+reference,none,answer_all,,,none,test,table,SUPPORTS,SUPPORTS,246,,,,,,,
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin,0.3,0.7706551384745572,per_checker,test,table,SUPPORTS,SUPPORTS,117,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,table,SUPPORTS,REFUTES,2,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,lr_margin_agreement,0.3,0.7717594280505996,per_checker,test,table,SUPPORTS,SUPPORTS,117,411.0,0.00012165450121654502,certified_under_assumptions,367.0,0.21677495569994093,0.1771117166212534,2.131968402248265e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,margin,0.3,19.96875,per_checker,test,table,SUPPORTS,SUPPORTS,117,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,negative_entropy,0.3,-4.6844281026393645e-08,per_checker,test,table,SUPPORTS,SUPPORTS,118,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,12,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,table,SUPPORTS,REFUTES,1,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,raw_confidence,0.3,0.9999999977949656,per_checker,test,table,SUPPORTS,SUPPORTS,117,411.0,0.00012165450121654502,certified_under_assumptions,365.0,0.21559362079149438,0.17534246575342466,1.8556478139983315e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,table,NOT ENOUGH INFO,SUPPORTS,13,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,table,REFUTES,REFUTES,3,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,table,REFUTES,SUPPORTS,11,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05
+original_cases,betting,temperature_confidence,0.3,0.76135325991816,per_checker,test,table,SUPPORTS,SUPPORTS,119,411.0,0.00012165450121654502,certified_under_assumptions,370.0,0.21854695806261076,0.17297297297297298,1.1672091420580051e-05

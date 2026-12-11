@@ -1,0 +1,43 @@
+{
+  "revision": "be6febb761b0b2807687e61e0b5282e459df2fa0",
+  "seed": 43,
+  "source": "official test; same unused page pool for new calibration and test",
+  "sources": {
+    "dev": {
+      "url": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/dev.jsonl",
+      "sha256": "544934677f5d133873e6d38f4557f8966f4efa5d3d70874ffe6913f2091b86b5"
+    },
+    "test": {
+      "url": "https://huggingface.co/datasets/tals/vitaminc/resolve/be6febb761b0b2807687e61e0b5282e459df2fa0/test.jsonl",
+      "sha256": "7ad1808dbc30c62e0a1427a53022d0dfaff668a1fde3c4b612a2d266edd753ad"
+    }
+  },
+  "eligible_pages": 2738,
+  "selection": "SHA256 order, one whole case per page, no label stratification",
+  "excluded": "All stage1/stage2 pages, case_ids, unique_ids and exact claim/evidence pairs",
+  "counts": {
+    "calibration": {
+      "cases": 500,
+      "examples": 1533,
+      "pages": 500
+    },
+    "test": {
+      "cases": 200,
+      "examples": 627,
+      "pages": 200
+    }
+  },
+  "new_page_overlap": 0,
+  "old_page_overlap": 0,
+  "labels": "Separate files; not scored or inspected for class balance; not encrypted",
+  "assumptions": "Distinct pages reduce dependence, but do not prove iid; no arbitrary shift guarantee",
+  "files_sha256": {
+    "calibration_inputs.jsonl": "adb0b33e96102f59c3ea99eee3c27845f48e3684706109a6ba55ccb92833eada",
+    "calibration_labels.jsonl": "2012e9e4c8fba84731c4b30cc629eaa85afae046fb459c0c9afba8d60495be32",
+    "page_audit.json": "148836aecf98186da203223e6ce0bbcbd732a47de800434ec638ca5d5862ab1d",
+    "page_overlaps.csv": "abed436f5d1f3dd28a608bdee1a89fd903b7f1dde9e62e426aa0b56745090a56",
+    "stage2_pages.csv": "b393f8783b5283d55dd8d086180ca70d600ffeaf2664fb4a159e8e323866b46e",
+    "test_inputs.jsonl": "37c7606dc12fea3bf7cb33cb37e71e9447297363967809a36a34703eb3f3d860",
+    "test_labels.jsonl": "f6dbdda16bb4d872bd84b177f14cb9611472eab7312c453f103764507b7960ae"
+  }
+}

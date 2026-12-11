@@ -1,0 +1,112 @@
+{
+  "counts": {
+    "baseline_dev": {
+      "examples": 657,
+      "cases": 200,
+      "pages": 156,
+      "pages_with_multiple_cases": 13,
+      "max_cases_per_page": 24
+    },
+    "baseline_test": {
+      "examples": 669,
+      "cases": 200,
+      "pages": 176,
+      "pages_with_multiple_cases": 14,
+      "max_cases_per_page": 6
+    },
+    "calibration": {
+      "examples": 1693,
+      "cases": 500,
+      "pages": 342,
+      "pages_with_multiple_cases": 51,
+      "max_cases_per_page": 74
+    },
+    "fit": {
+      "examples": 681,
+      "cases": 200,
+      "pages": 151,
+      "pages_with_multiple_cases": 13,
+      "max_cases_per_page": 34
+    },
+    "test": {
+      "examples": 676,
+      "cases": 200,
+      "pages": 174,
+      "pages_with_multiple_cases": 20,
+      "max_cases_per_page": 4
+    }
+  },
+  "overlaps": [
+    {
+      "left": "baseline_dev",
+      "right": "baseline_test",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    },
+    {
+      "left": "baseline_dev",
+      "right": "calibration",
+      "shared_pages": 44,
+      "left_cases_on_shared_pages": 82,
+      "right_cases_on_shared_pages": 156
+    },
+    {
+      "left": "baseline_dev",
+      "right": "fit",
+      "shared_pages": 26,
+      "left_cases_on_shared_pages": 64,
+      "right_cases_on_shared_pages": 69
+    },
+    {
+      "left": "baseline_dev",
+      "right": "test",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    },
+    {
+      "left": "baseline_test",
+      "right": "calibration",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    },
+    {
+      "left": "baseline_test",
+      "right": "fit",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    },
+    {
+      "left": "baseline_test",
+      "right": "test",
+      "shared_pages": 21,
+      "left_cases_on_shared_pages": 37,
+      "right_cases_on_shared_pages": 35
+    },
+    {
+      "left": "calibration",
+      "right": "fit",
+      "shared_pages": 35,
+      "left_cases_on_shared_pages": 146,
+      "right_cases_on_shared_pages": 78
+    },
+    {
+      "left": "calibration",
+      "right": "test",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    },
+    {
+      "left": "fit",
+      "right": "test",
+      "shared_pages": 0,
+      "left_cases_on_shared_pages": 0,
+      "right_cases_on_shared_pages": 0
+    }
+  ],
+  "limitation": "No case overlap does not imply independence. Page aliases and shared topics are not resolved."
+}

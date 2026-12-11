@@ -1,0 +1,11 @@
+left,right,shared_pages,left_cases_on_shared_pages,right_cases_on_shared_pages
+baseline_dev,baseline_test,0,0,0
+baseline_dev,calibration,44,82,156
+baseline_dev,fit,26,64,69
+baseline_dev,test,0,0,0
+baseline_test,calibration,0,0,0
+baseline_test,fit,0,0,0
+baseline_test,test,21,37,35
+calibration,fit,35,146,78
+calibration,test,0,0,0
+fit,test,0,0,0

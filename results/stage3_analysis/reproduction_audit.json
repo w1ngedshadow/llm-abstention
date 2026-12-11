@@ -1,0 +1,33 @@
+{
+  "identical_reproduced_files": 25,
+  "files": [
+    "data/stage3/calibration_inputs.jsonl",
+    "data/stage3/calibration_labels.jsonl",
+    "data/stage3/manifest.json",
+    "data/stage3/page_audit.json",
+    "data/stage3/page_overlaps.csv",
+    "data/stage3/stage2_pages.csv",
+    "data/stage3/test_inputs.jsonl",
+    "data/stage3/test_labels.jsonl",
+    "results/stage3_checks/selected_thresholds.csv",
+    "results/stage3_checks/selection.json",
+    "results/stage3_checks/selection.sha256",
+    "results/stage3_checks/threshold_checks.csv",
+    "results/stage3_evaluation/audit.json",
+    "results/stage3_evaluation/test_by_class.csv",
+    "results/stage3_evaluation/test_summary.csv",
+    "results/stage3_analysis/analysis_audit.json",
+    "results/stage3_analysis/by_class.csv",
+    "results/stage3_analysis/certified_coverage.png",
+    "results/stage3_analysis/confusion.csv",
+    "results/stage3_analysis/format_agreement.csv",
+    "results/stage3_analysis/inference_costs.csv",
+    "results/stage3_analysis/nei_error_examples.jsonl",
+    "results/stage3_analysis/risk_coverage.csv",
+    "results/stage3_analysis/risk_coverage.png",
+    "results/stage3_plan.json"
+  ],
+  "original_files_unchanged": 28,
+  "model_runs": 0,
+  "github_writes": 0
+}
