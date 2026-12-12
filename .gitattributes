@@ -1,0 +1,6 @@
+# Keep the original bytes of files covered by SHA-256 checks.
+data/stage3/** -text
+results/stage3/** -text
+results/stage3_calibration/** -text
+results/**/selection.json -text
+report/stage3_protocol.md -text
