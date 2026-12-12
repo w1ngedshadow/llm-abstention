@@ -1,0 +1,5 @@
+layout,metric,method,reference,checker,target,difference,low,high,valid_draws
+table,coverage,lr_margin_agreement,lr_margin,betting,0.3,-0.04625199362041471,-0.06389776357827476,-0.030062103805467245,10000
+table,risk,lr_margin_agreement,lr_margin,betting,0.3,0.0036569323862141456,-0.017285015700169975,0.021667720831406886,10000
+text,coverage,lr_margin_agreement,lr_margin,betting,0.3,-0.04784688995215308,-0.06575024142926124,-0.03144654088050314,10000
+text,risk,lr_margin_agreement,lr_margin,betting,0.3,0.008928571428571425,-0.008824715370018998,0.024499254636176332,10000
