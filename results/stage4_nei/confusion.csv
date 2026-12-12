@@ -1,0 +1,55 @@
+label,SUPPORTS,REFUTES,NOT ENOUGH INFO,ABSTAIN,layout,method
+SUPPORTS,158,0,0,155,table,margin
+REFUTES,20,11,0,154,table,margin
+NOT ENOUGH INFO,18,3,0,108,table,margin
+SUPPORTS,158,0,0,155,table,raw_confidence
+REFUTES,20,11,0,154,table,raw_confidence
+NOT ENOUGH INFO,18,3,0,108,table,raw_confidence
+SUPPORTS,157,0,0,156,table,negative_entropy
+REFUTES,20,11,0,154,table,negative_entropy
+NOT ENOUGH INFO,18,3,0,108,table,negative_entropy
+SUPPORTS,147,2,0,164,table,temperature
+REFUTES,19,22,0,144,table,temperature
+NOT ENOUGH INFO,15,4,0,110,table,temperature
+SUPPORTS,147,2,0,164,table,ecl
+REFUTES,19,22,0,144,table,ecl
+NOT ENOUGH INFO,15,4,0,110,table,ecl
+SUPPORTS,158,0,0,155,table,lr_margin
+REFUTES,20,11,0,154,table,lr_margin
+NOT ENOUGH INFO,18,3,0,108,table,lr_margin
+SUPPORTS,139,0,0,174,table,lr_margin_agreement
+REFUTES,19,6,0,160,table,lr_margin_agreement
+NOT ENOUGH INFO,15,2,0,112,table,lr_margin_agreement
+SUPPORTS,146,0,0,167,table,lr_probs
+REFUTES,20,0,0,165,table,lr_probs
+NOT ENOUGH INFO,14,0,0,115,table,lr_probs
+SUPPORTS,246,63,4,0,table,always_answer
+REFUTES,49,127,9,0,table,always_answer
+NOT ENOUGH INFO,47,61,21,0,table,always_answer
+SUPPORTS,171,1,0,141,text,margin
+REFUTES,23,22,0,140,text,margin
+NOT ENOUGH INFO,21,2,0,106,text,margin
+SUPPORTS,171,1,0,141,text,raw_confidence
+REFUTES,23,23,0,139,text,raw_confidence
+NOT ENOUGH INFO,22,2,0,105,text,raw_confidence
+SUPPORTS,171,1,0,141,text,negative_entropy
+REFUTES,23,23,0,139,text,negative_entropy
+NOT ENOUGH INFO,22,2,0,105,text,negative_entropy
+SUPPORTS,166,4,0,143,text,temperature
+REFUTES,22,31,0,132,text,temperature
+NOT ENOUGH INFO,22,3,0,104,text,temperature
+SUPPORTS,166,4,0,143,text,ecl
+REFUTES,22,31,0,132,text,ecl
+NOT ENOUGH INFO,22,3,0,104,text,ecl
+SUPPORTS,171,1,0,141,text,lr_margin
+REFUTES,23,22,0,140,text,lr_margin
+NOT ENOUGH INFO,21,2,0,106,text,lr_margin
+SUPPORTS,155,0,0,158,text,lr_margin_agreement
+REFUTES,20,12,0,153,text,lr_margin_agreement
+NOT ENOUGH INFO,21,2,0,106,text,lr_margin_agreement
+SUPPORTS,161,0,0,152,text,lr_probs
+REFUTES,21,0,0,164,text,lr_probs
+NOT ENOUGH INFO,21,0,0,108,text,lr_probs
+SUPPORTS,251,61,1,0,text,always_answer
+REFUTES,54,126,5,0,text,always_answer
+NOT ENOUGH INFO,54,58,17,0,text,always_answer

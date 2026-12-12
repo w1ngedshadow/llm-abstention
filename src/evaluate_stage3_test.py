@@ -38,7 +38,7 @@ def frozen_scores(data, params):
     return pd.concat(blocks, ignore_index=True)
 
 
-def main():
+def load_test_scores():
     directory = ROOT / "results/stage3_calibration"
     selection_path = directory / "selection.json"
     if digest(selection_path) != (directory / "selection.sha256").read_text().strip():
@@ -66,6 +66,13 @@ def main():
     if not data.label.isin(LABELS).all() or not data.layout.isin(["text", "table"]).all():
         raise ValueError("Unknown class or layout")
     scores = frozen_scores(data, params)
+    hashes = dict(selection=digest(selection_path), predictions=digest(prediction_file),
+                  labels=digest(data_dir / "test_labels.jsonl"))
+    return scores, selection, hashes
+
+
+def main():
+    scores, selection, hashes = load_test_scores()
     output = ROOT / "results/stage3_final_test"
     output.mkdir(exist_ok=True)
     summarize(scores, output)
@@ -89,8 +96,6 @@ def main():
                 (summary if label == "ALL" else classes).append(row)
     pd.DataFrame(summary).to_csv(output / "test_summary.csv", index=False)
     pd.DataFrame(classes).to_csv(output / "test_by_class.csv", index=False)
-    hashes = dict(selection=digest(selection_path), predictions=digest(prediction_file),
-                  labels=digest(data_dir / "test_labels.jsonl"))
     (output / "input_hashes.json").write_text(json.dumps(hashes, indent=2) + "\n")
 
 
