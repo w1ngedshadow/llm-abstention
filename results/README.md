@@ -7,6 +7,8 @@
 - [Ошибки при недостатке информации](stage4_nei/) и [потерянные правильные ответы](stage4_abstentions/).
 - [95% доверительные интервалы риска и охвата](stage4_statistics/intervals.csv) и [парные разности](stage4_statistics/paired_differences.csv) приведены в долях единицы. [Описание bootstrap по страницам](../report/stage4_statistics.md).
 - Графики четвёртого этапа — [охват после проверки порогов](stage4_statistics/certified_coverage.png), [риск и охват с отмеченными порогами](stage4_statistics/risk_coverage.png), [распределение margin для NEI](stage4_statistics/nei_margin.png).
+- [Все 13 методов](stage4_methods/comparison.csv) — ECE по 10 интервалам, AURC, оценка Брайера, стоимость и результаты betting при цели 30%. Пустой риск означает полный отказ. Для margin и отрицательной энтропии ECE и оценка Брайера не рассчитываются.
+- [Парные подсчёты](stage4_methods/diagnostics.json) — статистика fit, коэффициенты регрессии в исходных единицах, изменения вердиктов и решения для REFUTES.
 - [Сравнение методов](../report/stage4_methods.md) и [команды воспроизведения](../README.md#воспроизведение-на-cpu).
 
 ## Первый этап

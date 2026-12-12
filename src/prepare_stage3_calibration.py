@@ -1,4 +1,5 @@
 """Prepare the 13 calibration scores and fit-only threshold grids for stage 3."""
+import argparse
 import json
 from hashlib import sha256
 
@@ -8,7 +9,7 @@ import pandas as pd
 from stage3_scores import METHODS, ROOT, score_with_models
 
 
-def main():
+def main(check=False):
     directory = ROOT / "results/stage3"
     old = pd.read_csv(ROOT / "results/stage2_predictions.csv", float_precision="round_trip")
     fit = old.loc[old.split.eq("fit")]
@@ -34,14 +35,26 @@ def main():
                                  coef=classifier.coef_[0].tolist(), intercept=classifier.intercept_.item())
     scores = rows.loc[rows.split.eq("calibration")].drop(columns=["label", "correct"])
     output = directory / "calibration_scores.csv"
-    scores.to_csv(output, index=False)
+    csv_bytes = scores.to_csv(index=False, lineterminator="\n").encode("utf-8")
     plan = dict(temperature=temperature, ecl_temperature=ecl, cascade_gate=gate,
                 regressions=regressions, thresholds=thresholds,
                 calibration_predictions_sha256=sha256(path.read_bytes()).hexdigest(),
-                calibration_scores_sha256=sha256(output.read_bytes()).hexdigest())
-    (directory / "fit_parameters.json").write_text(json.dumps(plan, indent=2, allow_nan=False) + "\n")
+                calibration_scores_sha256=sha256(csv_bytes).hexdigest())
+    parameters = directory / "fit_parameters.json"
+    plan_bytes = (json.dumps(plan, indent=2, allow_nan=False) + "\n").encode("utf-8")
+    if check:
+        if output.read_bytes() != csv_bytes or parameters.read_bytes() != plan_bytes:
+            raise ValueError("Fit outputs differ from the frozen files. Check inputs and CPU environment.")
+        print("Verified calibration scores, fit parameters and grids.")
+    else:
+        if output.exists() or parameters.exists():
+            raise FileExistsError("Fit outputs already exist. Use --check to reproduce without writing.")
+        output.write_bytes(csv_bytes)
+        parameters.write_bytes(plan_bytes)
     print(len(scores), sum(map(len, thresholds.values())))
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--check", action="store_true", help="Refit and compare with frozen files without writing")
+    main(parser.parse_args().check)

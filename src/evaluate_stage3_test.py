@@ -1,5 +1,7 @@
 """Apply the frozen joint thresholds and fit parameters to the new test split."""
+import argparse
 import json
+from pathlib import Path
 from hashlib import sha256
 
 import numpy as np
@@ -71,10 +73,18 @@ def load_test_scores():
     return scores, selection, hashes
 
 
-def main():
+def main(output=None):
     scores, selection, hashes = load_test_scores()
-    output = ROOT / "results/stage3_final_test"
-    output.mkdir(exist_ok=True)
+    original = ROOT / "results/stage3_final_test"
+    if original.exists():
+        expected = json.loads((original / "input_hashes.json").read_text())
+        if hashes != expected:
+            raise ValueError("Inputs differ from the original test evaluation")
+    if output is None:
+        output = original
+        output.mkdir(exist_ok=True)
+    else:
+        output.mkdir(parents=True, exist_ok=False)
     summarize(scores, output)
     summary, classes = [], []
     decisions = selection["selected"] + [dict(checker="baseline", method="always_answer", target=None, threshold=None)]
@@ -100,4 +110,6 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, help="Write the evaluation to a new directory")
+    main(parser.parse_args().output_dir)

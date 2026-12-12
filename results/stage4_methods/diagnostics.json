@@ -1,0 +1,60 @@
+{
+  "fit": [
+    {
+      "agreement": 0,
+      "count": 95,
+      "correct": 50,
+      "mean_margin": 6.222697368421053
+    },
+    {
+      "agreement": 1,
+      "count": 586,
+      "correct": 385,
+      "mean_margin": 14.316392918088738
+    }
+  ],
+  "model": {
+    "intercept": -0.43599859381210104,
+    "margin": 0.08888528620539543,
+    "agreement": -0.1315168436213407,
+    "threshold": 0.724827079759959,
+    "margin_if_different": 15.801625539800444,
+    "margin_if_same": 17.281249999999993
+  },
+  "test": {
+    "pairs": 627,
+    "different": 77,
+    "both_correct": 364,
+    "only_text_correct": 30,
+    "only_table_correct": 30,
+    "both_wrong": 203,
+    "different_both_wrong": 17,
+    "margin_both": 187,
+    "margin_text_only": 53,
+    "margin_table_only": 23,
+    "margin_neither": 364,
+    "margin_both_different": 0,
+    "table": {
+      "dropped": 29,
+      "dropped_same": 29,
+      "dropped_correct": 24,
+      "added": 0,
+      "refutes_total": 185,
+      "refutes_correct": 127,
+      "refutes_accepted": 31,
+      "refutes_kept_correct": 11,
+      "refutes_as_supports": 20
+    },
+    "text": {
+      "dropped": 30,
+      "dropped_same": 30,
+      "dropped_correct": 26,
+      "added": 0,
+      "refutes_total": 185,
+      "refutes_correct": 126,
+      "refutes_accepted": 45,
+      "refutes_kept_correct": 22,
+      "refutes_as_supports": 23
+    }
+  }
+}
