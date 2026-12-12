@@ -24,6 +24,19 @@
 - **Цена отказа.** На тексте margin отсеял 186 ошибок и 201 правильный ответ. На таблице — 192 ошибки и 225 правильных ответов. [Разбор по классам](report/stage4_abstentions.md)
 - **Качество и затраты.** Регрессия по трём логитам дала наименьшую площадь под кривой риска и охвата (AURC), но ни один её порог не прошёл проверку на таблицах. Добавление согласия к регрессии по margin уменьшило охват в обоих форматах. [Сравнение методов, адаптации ECL и каскада](report/stage4_methods.md) · [Кривые риска и охвата](results/stage3_final_test/risk_coverage.png)
 
+### Что изменилось при втором вызове
+
+При цели риска 30% сравнили две регрессии по margin. Вторая дополнительно учитывала совпадение вердиктов в двух форматах. Из её показателей вычли показатели первой регрессии. Для каждой заранее выбрали свой порог, поэтому разности отражают и добавление признака, и смену порога.
+
+| Формат | Изменение охвата, п. п. (95% ДИ) | Изменение риска, п. п. (95% ДИ) |
+| --- | ---: | ---: |
+| Текст | −4,78 [−6,58 … −3,14] | +0,89 [−0,88 … +2,45] |
+| Таблица | −4,63 [−6,39 … −3,01] | +0,37 [−1,73 … +2,17] |
+
+Охват снизился в обоих форматах. Оба интервала для изменения риска включают ноль, поэтому убедительных данных о снижении риска нет. Для парного bootstrap 10 000 раз выбирали с возвращением 200 тестовых страниц целиком. Интервалы описывают разброс оценок при фиксированных порогах. Статистическую проверку порогов проводили отдельно на калибровочных данных.
+
+[Расчёт интервалов](report/stage4_statistics.md) · [Охват после проверки HB и betting](results/stage4_statistics/certified_coverage.png) · [Пороги на кривых риска и охвата](results/stage4_statistics/risk_coverage.png) · [Распределение margin для NEI](results/stage4_statistics/nei_margin.png)
+
 ## Воспроизведение на CPU
 
 Из корня проекта в отдельном окружении Python 3.11 выполните команды ниже. Указаны версии библиотек для анализа сохранённых предсказаний.
@@ -34,10 +47,13 @@ python src/evaluate_stage3_test.py
 python src/analyze_stage4_nei.py
 python src/analyze_stage4_abstentions.py
 python src/compare_stage4_methods.py
+python src/analyze_stage4_statistics.py --output-dir results/stage4_statistics_repeat
 python -m unittest discover -s tests -q
 ```
 
 Первая команда после установки проверяет контрольные суммы и пересчитывает [итоговые метрики](results/stage3_final_test/) по сохранённым порогам. Следующие две обновляют [результаты NEI](results/stage4_nei/) и [анализ отказов](results/stage4_abstentions/). Сравнение методов выводится в терминал. Для повторной проверки калибровки в отдельном каталоге см. [инструкцию](report/stage3_calibration.md#запуск-и-проверка).
+
+Скрипт `analyze_stage4_statistics.py` сверяет 632 строки с итоговыми метриками и сохраняет две таблицы и три графика в новый каталог. При повторном запуске укажите свободный путь в `--output-dir`. Сравнить результаты можно с [сохранёнными таблицами и графиками](results/stage4_statistics/). Внешний вид графиков может зависеть от версии Matplotlib.
 
 Для повторного получения логитов нужны CUDA, [полное окружение](requirements.txt) и [ноутбук Qwen](results/stage3_predictions.ipynb). Новый прогон меняет замеры времени и контрольные суммы, поэтому его следует проводить в отдельной копии проекта.
 
@@ -46,8 +62,9 @@ python -m unittest discover -s tests -q
 1. [Первый этап](report/baseline.md) — исходная уверенность, температурная калибровка и [ноутбук](results/baseline_vitaminc.ipynb).
 2. [Второй этап](report/stage2_method.md) — согласие ответов и [Learn then Test для текстового вердикта](report/stage2_ltt.md).
 3. Третий этап — [подготовка новых данных](report/stage3_egor.md), [описание оценок уверенности](report/stage3_method.md) и совместная проверка двух форматов. Предварительные результаты на 676 примерах приведены отдельно от итогового теста на 627 примерах.
+4. Четвёртый этап — [сравнение методов и затрат](report/stage4_methods.md), анализ ошибок и отказов, [доверительные интервалы и парное сравнение](report/stage4_statistics.md).
 
 ## Команда
 
-- **Георгий Кварацхелия** — прогоны Qwen, 13 оценок уверенности, адаптация ECL, каскад, [итоговая оценка](https://github.com/w1ngedshadow/llm-abstention/commit/a9a853e) и [анализ методов](https://github.com/w1ngedshadow/llm-abstention/commit/ac587ab).
-- **Егор Горошко** — [разбиение по страницам и betting](https://github.com/w1ngedshadow/llm-abstention/commit/6e261be), групповые проверки HB, [выбор и фиксация общих порогов](https://github.com/w1ngedshadow/llm-abstention/commit/2413002), анализ ошибок и тесты воспроизводимости.
+- **Георгий Кварацхелия** — прогоны Qwen, 13 оценок уверенности, адаптация ECL, каскад, [итоговая оценка](https://github.com/w1ngedshadow/llm-abstention/commit/a9a853e), [анализ ошибок NEI](https://github.com/w1ngedshadow/llm-abstention/commit/3d2faa0), [разбор напрасных отказов](https://github.com/w1ngedshadow/llm-abstention/commit/54e39a3) и [анализ методов](https://github.com/w1ngedshadow/llm-abstention/commit/ac587ab).
+- **Егор Горошко** — [разбиение по страницам и betting](https://github.com/w1ngedshadow/llm-abstention/commit/6e261be), групповые проверки HB, [выбор и фиксация общих порогов](https://github.com/w1ngedshadow/llm-abstention/commit/2413002), анализ ошибок, [парный bootstrap по страницам, графики и тесты](https://github.com/w1ngedshadow/llm-abstention/commit/8f26ec4).

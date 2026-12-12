@@ -5,6 +5,8 @@
 - [Общие пороги для двух форматов](stage3_calibration/selected_thresholds.csv) выбраны на 500 страницах до оценки тестовых меток.
 - [Итоговый тест на 627 примерах](stage3_final_test/) — риск и охват в `test_summary.csv`, разбивка по классам в `test_by_class.csv`, AURC, оценка Брайера и затраты в `summary.csv`.
 - [Ошибки при недостатке информации](stage4_nei/) и [потерянные правильные ответы](stage4_abstentions/).
+- [95% доверительные интервалы риска и охвата](stage4_statistics/intervals.csv) и [парные разности](stage4_statistics/paired_differences.csv) приведены в долях единицы. [Описание bootstrap по страницам](../report/stage4_statistics.md).
+- Графики четвёртого этапа — [охват после проверки порогов](stage4_statistics/certified_coverage.png), [риск и охват с отмеченными порогами](stage4_statistics/risk_coverage.png), [распределение margin для NEI](stage4_statistics/nei_margin.png).
 - [Сравнение методов](../report/stage4_methods.md) и [команды воспроизведения](../README.md#воспроизведение-на-cpu).
 
 ## Первый этап
